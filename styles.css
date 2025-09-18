@@ -1,0 +1,12 @@
+.imperio { background-color: red; }
+.rebelde { background-color: blue; }
+
+#darth { font-size: 1.4em; }
+#luke { font-style: italic; }
+
+.soldado-borde { border: 2px dashed #333; padding: 4px; }
+.soldado-espaciado { letter-spacing: 1px; }
+
+.apoyo { text-align: center; }
+
+.nave { text-transform: uppercase; }
